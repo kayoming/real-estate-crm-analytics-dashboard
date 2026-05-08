@@ -1,0 +1,301 @@
+lead_id,created_date,name,channel,lead_type,suburb,budget,property_type,timeline,inspection_requested,pre_approved,message
+1,2026-03-16,Lucas,REA,tenant,Chatswood,1142,townhouse,immediate,1,0,Is this rental still available?
+2,2026-03-14,Lucas,Instagram,buyer,Hurstville,705649,townhouse,immediate,0,0,I am just browsing and comparing suburbs.
+3,2026-04-21,Olivia,REA,buyer,Newtown,1363557,house,within_2_weeks,1,1,I am interested in this property and want to know the price guide.
+4,2026-03-06,Grace,Domain,tenant,Strathfield,1317,house,within_1_month,0,0,I need to move in as soon as possible.
+5,2026-04-29,Grace,Domain,tenant,Ryde,750,townhouse,within_3_months,0,0,Can you send me the inspection time?
+6,2026-04-12,Lucas,Agency Website,tenant,Chatswood,1325,unit,immediate,0,0,Is this rental still available?
+7,2026-03-11,Ethan,Agency Website,buyer,Bondi,1209893,townhouse,within_1_month,1,1,Can I inspect this property this weekend?
+8,2026-03-11,Isla,Facebook,tenant,Burwood,1397,townhouse,just_browsing,0,0,Is this property pet friendly?
+9,2026-04-21,Sophie,Facebook,buyer,Burwood,788807,unit,immediate,0,0,Is this property still available?
+10,2026-04-26,Isla,REA,tenant,Burwood,592,unit,within_3_months,1,0,I need to move in as soon as possible.
+11,2026-03-15,Mia,Instagram,buyer,Zetland,840650,unit,just_browsing,1,1,Can I inspect this property this weekend?
+12,2026-04-08,Amelia,Facebook,tenant,Newtown,1060,house,within_2_weeks,1,0,I need to move in as soon as possible.
+13,2026-04-19,Sophie,Domain,tenant,Burwood,895,unit,immediate,1,0,I am just checking what rentals are available.
+14,2026-04-02,Jack,Referral,tenant,Burwood,1311,townhouse,within_1_month,0,0,Is this property pet friendly?
+15,2026-04-04,Chloe,Domain,tenant,Hurstville,781,house,within_1_month,0,0,Can I inspect this apartment this Saturday?
+16,2026-03-16,Noah,REA,tenant,Hurstville,530,unit,within_1_month,1,0,I am just checking what rentals are available.
+17,2026-03-09,James,Instagram,tenant,Sydney,721,townhouse,just_browsing,0,0,I am looking for a two-bedroom unit near the station.
+18,2026-04-15,Henry,Facebook,tenant,Strathfield,898,townhouse,just_browsing,0,0,I am just checking what rentals are available.
+19,2026-03-05,Sophie,Domain,tenant,Hurstville,1017,unit,within_2_weeks,0,0,Is this property pet friendly?
+20,2026-03-15,Amelia,Domain,tenant,Strathfield,522,townhouse,immediate,0,0,Is this property pet friendly?
+21,2026-04-16,Ruby,Instagram,buyer,Zetland,1159602,house,within_3_months,0,0,I am looking for a family home near public transport.
+22,2026-04-12,Liam,Agency Website,tenant,Newtown,870,house,immediate,0,0,Can I inspect this apartment this Saturday?
+23,2026-04-16,Sophie,Domain,tenant,Bondi,646,unit,immediate,1,0,I am just checking what rentals are available.
+24,2026-03-18,Isla,REA,tenant,Chatswood,903,townhouse,within_3_months,0,0,Is this rental still available?
+25,2026-03-06,Lucas,REA,tenant,Newtown,947,house,just_browsing,0,0,Is this property pet friendly?
+26,2026-03-01,Grace,Agency Website,buyer,Zetland,1248210,house,immediate,0,1,Can you send me the contract and inspection time?
+27,2026-03-14,Noah,Instagram,tenant,Ryde,512,townhouse,within_2_weeks,1,0,Can you send me the inspection time?
+28,2026-04-02,Chloe,REA,tenant,Parramatta,970,unit,immediate,1,0,I would like to apply for this property.
+29,2026-04-13,Lucas,Facebook,tenant,Chatswood,1361,townhouse,just_browsing,0,0,Is this property pet friendly?
+30,2026-03-27,Ruby,Instagram,tenant,Ryde,773,house,just_browsing,0,0,Is this property pet friendly?
+31,2026-03-09,Henry,Facebook,buyer,Strathfield,802133,unit,within_2_weeks,1,1,Can you send me the contract and inspection time?
+32,2026-04-02,Ava,REA,tenant,Strathfield,1352,unit,immediate,0,0,Is this property pet friendly?
+33,2026-04-23,Oliver,Referral,buyer,Burwood,1759269,unit,within_1_month,0,1,I would like to make an offer if the inspection goes well.
+34,2026-03-08,Jack,Referral,tenant,Ryde,609,house,within_2_weeks,1,0,I need to move in as soon as possible.
+35,2026-04-13,Ava,Instagram,tenant,Zetland,707,unit,within_1_month,0,0,Is this rental still available?
+36,2026-03-22,Mia,Referral,buyer,Burwood,988861,townhouse,within_1_month,0,0,Can you send me the contract and inspection time?
+37,2026-03-05,Mia,Instagram,buyer,Parramatta,1424302,townhouse,just_browsing,0,0,I am interested in this property and want to know the price guide.
+38,2026-03-24,Noah,Agency Website,buyer,Bondi,1173301,townhouse,within_2_weeks,0,1,Can I inspect this property this weekend?
+39,2026-04-29,Lucas,REA,buyer,Sydney,1514644,unit,just_browsing,1,0,I am interested in this property and want to know the price guide.
+40,2026-03-11,Jack,Facebook,buyer,Parramatta,1637108,unit,within_3_months,0,1,I am just browsing and comparing suburbs.
+41,2026-03-15,Olivia,Referral,buyer,Bondi,1485643,house,within_1_month,1,0,I would like to make an offer if the inspection goes well.
+42,2026-04-11,Chloe,Facebook,tenant,Ryde,789,unit,within_1_month,1,0,Is this rental still available?
+43,2026-03-07,William,Facebook,buyer,Strathfield,1307829,house,within_2_weeks,1,0,Can I inspect this property this weekend?
+44,2026-03-03,Liam,Domain,buyer,Ryde,1779215,townhouse,just_browsing,0,1,I am just browsing and comparing suburbs.
+45,2026-04-09,Sophie,Referral,buyer,Chatswood,1279821,townhouse,within_3_months,0,1,I would like to make an offer if the inspection goes well.
+46,2026-04-05,Mia,REA,buyer,Newtown,1445125,townhouse,within_1_month,1,1,I am interested in this property and want to know the price guide.
+47,2026-03-19,Charlotte,Facebook,buyer,Hurstville,1325805,house,within_3_months,0,1,Can you send me the contract and inspection time?
+48,2026-04-12,Amelia,Agency Website,buyer,Ryde,1352940,unit,within_2_weeks,1,0,I am just browsing and comparing suburbs.
+49,2026-03-02,Noah,REA,buyer,Zetland,802731,house,within_2_weeks,0,0,I am looking for a family home near public transport.
+50,2026-03-26,Lucas,REA,tenant,Parramatta,1364,unit,within_3_months,1,0,I am looking for a two-bedroom unit near the station.
+51,2026-03-04,Oliver,REA,tenant,Chatswood,917,unit,within_2_weeks,1,0,I am just checking what rentals are available.
+52,2026-04-27,Leo,Referral,buyer,Zetland,1593864,house,within_3_months,1,1,I am just browsing and comparing suburbs.
+53,2026-03-18,Isla,Domain,buyer,Burwood,1141768,house,just_browsing,1,0,Is this property still available?
+54,2026-03-10,Lucas,Facebook,buyer,Sydney,1098691,unit,just_browsing,0,0,I am looking for a family home near public transport.
+55,2026-03-04,Charlotte,Facebook,buyer,Newtown,690961,townhouse,within_1_month,1,1,I am looking for a family home near public transport.
+56,2026-04-18,Grace,Facebook,buyer,Ryde,1795322,townhouse,immediate,1,1,I am just browsing and comparing suburbs.
+57,2026-04-01,Olivia,Facebook,buyer,Strathfield,1497913,townhouse,within_2_weeks,1,1,I am interested in this property and want to know the price guide.
+58,2026-04-07,Ruby,Referral,buyer,Parramatta,826050,townhouse,within_2_weeks,0,1,I am looking for a family home near public transport.
+59,2026-03-04,Ava,Facebook,tenant,Strathfield,666,house,within_3_months,0,0,Can you send me the inspection time?
+60,2026-03-17,Amelia,Facebook,buyer,Parramatta,1781243,unit,within_3_months,1,1,Is this property still available?
+61,2026-04-18,Olivia,REA,tenant,Bondi,1309,unit,immediate,0,0,I would like to apply for this property.
+62,2026-04-12,Jack,Instagram,tenant,Bondi,926,townhouse,within_2_weeks,1,0,I need to move in as soon as possible.
+63,2026-03-20,Jack,Instagram,buyer,Parramatta,1304221,townhouse,within_2_weeks,0,0,I am looking for a family home near public transport.
+64,2026-03-07,Henry,Referral,buyer,Hurstville,903870,townhouse,within_2_weeks,0,0,I am pre-approved and looking to buy as soon as possible.
+65,2026-03-05,Chloe,Referral,buyer,Strathfield,676533,house,just_browsing,1,1,Can you send me the contract and inspection time?
+66,2026-04-10,Isla,Referral,tenant,Sydney,895,unit,within_3_months,1,0,I need to move in as soon as possible.
+67,2026-03-21,Lucas,Domain,buyer,Burwood,1595400,unit,within_3_months,1,1,Can you send me the contract and inspection time?
+68,2026-04-24,Sophie,REA,buyer,Zetland,1094847,house,within_1_month,0,1,I would like to make an offer if the inspection goes well.
+69,2026-04-03,Charlotte,Domain,buyer,Bondi,1502341,house,within_1_month,1,0,I am just browsing and comparing suburbs.
+70,2026-03-06,Henry,REA,buyer,Newtown,1160247,house,within_3_months,1,0,Is this property still available?
+71,2026-04-17,Oliver,Agency Website,buyer,Strathfield,1601572,house,just_browsing,1,1,I would like to make an offer if the inspection goes well.
+72,2026-03-21,Jack,Referral,buyer,Ryde,1038287,unit,within_2_weeks,0,0,I am just browsing and comparing suburbs.
+73,2026-04-23,Charlotte,Agency Website,buyer,Bondi,1406822,unit,within_1_month,1,0,I would like to make an offer if the inspection goes well.
+74,2026-03-18,Noah,Domain,tenant,Ryde,749,townhouse,just_browsing,0,0,I would like to apply for this property.
+75,2026-03-31,James,Facebook,buyer,Strathfield,1036638,unit,immediate,0,1,I would like to make an offer if the inspection goes well.
+76,2026-04-01,Amelia,Instagram,buyer,Parramatta,968194,unit,immediate,0,1,I would like to make an offer if the inspection goes well.
+77,2026-04-05,Liam,Instagram,tenant,Hurstville,1259,townhouse,within_2_weeks,0,0,Is this property pet friendly?
+78,2026-04-25,Ruby,Facebook,buyer,Burwood,776312,townhouse,within_3_months,1,1,Can I inspect this property this weekend?
+79,2026-04-12,Amelia,REA,tenant,Bondi,627,townhouse,within_2_weeks,1,0,Is this rental still available?
+80,2026-03-29,William,Facebook,tenant,Burwood,483,unit,immediate,1,0,I need to move in as soon as possible.
+81,2026-04-29,Ava,Referral,buyer,Hurstville,1064856,house,within_3_months,0,0,Can I inspect this property this weekend?
+82,2026-04-22,Mia,Domain,tenant,Parramatta,619,house,within_2_weeks,1,0,I need to move in as soon as possible.
+83,2026-04-14,Grace,Agency Website,buyer,Ryde,1782423,house,immediate,1,1,Can you send me the contract and inspection time?
+84,2026-04-26,Liam,Referral,tenant,Strathfield,1068,house,just_browsing,0,0,Can I inspect this apartment this Saturday?
+85,2026-04-18,Ava,Instagram,tenant,Parramatta,1231,unit,within_2_weeks,0,0,I am just checking what rentals are available.
+86,2026-04-10,James,Domain,buyer,Zetland,1379727,house,within_1_month,0,1,Is this property still available?
+87,2026-03-27,James,Agency Website,buyer,Newtown,726959,house,immediate,0,1,Can I inspect this property this weekend?
+88,2026-04-19,Grace,Instagram,buyer,Parramatta,1787901,house,within_1_month,1,0,I am looking for a family home near public transport.
+89,2026-04-09,James,Referral,tenant,Zetland,1228,unit,within_2_weeks,1,0,Is this property pet friendly?
+90,2026-03-29,James,Domain,buyer,Parramatta,1151843,townhouse,just_browsing,0,1,I am interested in this property and want to know the price guide.
+91,2026-03-06,Lucas,Domain,buyer,Zetland,896344,townhouse,just_browsing,0,1,I am interested in this property and want to know the price guide.
+92,2026-04-23,James,Facebook,buyer,Bondi,1607950,townhouse,within_1_month,1,1,I am interested in this property and want to know the price guide.
+93,2026-03-18,Liam,Agency Website,buyer,Ryde,1210301,unit,within_2_weeks,0,0,I would like to make an offer if the inspection goes well.
+94,2026-03-29,Oliver,Facebook,buyer,Strathfield,1347177,townhouse,just_browsing,1,0,I am looking for a family home near public transport.
+95,2026-04-06,Grace,REA,buyer,Newtown,741535,house,within_1_month,0,0,Can you send me the contract and inspection time?
+96,2026-03-03,Mia,Instagram,buyer,Hurstville,1346243,unit,within_3_months,0,1,Can you send me the contract and inspection time?
+97,2026-03-01,Mia,Facebook,tenant,Sydney,526,house,just_browsing,1,0,I need to move in as soon as possible.
+98,2026-04-24,Sophie,Referral,buyer,Ryde,1446937,house,just_browsing,1,0,Can you send me the contract and inspection time?
+99,2026-03-16,Henry,REA,tenant,Chatswood,894,unit,just_browsing,0,0,Is this rental still available?
+100,2026-03-03,Sophie,Domain,buyer,Burwood,1401752,house,within_2_weeks,1,0,I am looking for a family home near public transport.
+101,2026-04-06,Leo,REA,tenant,Sydney,530,townhouse,within_2_weeks,1,0,I am looking for a two-bedroom unit near the station.
+102,2026-03-15,Isla,Referral,tenant,Burwood,920,house,within_3_months,0,0,Can I inspect this apartment this Saturday?
+103,2026-03-29,Ethan,Instagram,buyer,Burwood,1539840,townhouse,within_1_month,0,0,I would like to make an offer if the inspection goes well.
+104,2026-04-24,James,Domain,buyer,Bondi,1449778,townhouse,within_1_month,0,1,Is this property still available?
+105,2026-03-18,Olivia,Instagram,buyer,Parramatta,1691712,house,within_1_month,0,1,I am just browsing and comparing suburbs.
+106,2026-04-13,Mia,Referral,buyer,Chatswood,732675,house,within_2_weeks,0,1,Can you send me the contract and inspection time?
+107,2026-04-16,Mia,Domain,tenant,Burwood,784,townhouse,just_browsing,1,0,I am looking for a two-bedroom unit near the station.
+108,2026-04-20,Oliver,Agency Website,tenant,Ryde,963,house,within_2_weeks,0,0,I would like to apply for this property.
+109,2026-04-21,Jack,Facebook,buyer,Chatswood,945188,unit,within_3_months,1,1,I am looking for a family home near public transport.
+110,2026-03-17,Oliver,Domain,buyer,Zetland,1422980,townhouse,immediate,1,0,I would like to make an offer if the inspection goes well.
+111,2026-03-31,Olivia,Instagram,buyer,Ryde,1337879,townhouse,within_1_month,0,0,I am just browsing and comparing suburbs.
+112,2026-04-11,Liam,Domain,tenant,Sydney,496,unit,within_3_months,1,0,I need to move in as soon as possible.
+113,2026-04-26,Oliver,REA,buyer,Newtown,1601359,house,immediate,0,0,I am looking for a family home near public transport.
+114,2026-04-23,James,Instagram,tenant,Newtown,736,unit,within_3_months,0,0,Can you send me the inspection time?
+115,2026-04-30,Lucas,Agency Website,tenant,Chatswood,1152,house,within_3_months,1,0,Can you send me the inspection time?
+116,2026-03-13,Jack,Facebook,tenant,Chatswood,1128,unit,within_3_months,1,0,Can I inspect this apartment this Saturday?
+117,2026-03-09,Ruby,REA,tenant,Chatswood,1299,townhouse,within_1_month,0,0,Is this property pet friendly?
+118,2026-04-19,Mia,Instagram,tenant,Parramatta,733,unit,within_2_weeks,1,0,I would like to apply for this property.
+119,2026-03-09,Olivia,Agency Website,buyer,Bondi,1328997,unit,within_2_weeks,0,0,I am interested in this property and want to know the price guide.
+120,2026-04-03,Jack,Referral,buyer,Chatswood,1648760,house,immediate,0,1,Is this property still available?
+121,2026-04-30,William,Domain,tenant,Ryde,758,house,within_3_months,0,0,Can I inspect this apartment this Saturday?
+122,2026-03-28,Jack,Facebook,tenant,Zetland,525,unit,within_3_months,1,0,Can you send me the inspection time?
+123,2026-03-18,William,Referral,tenant,Hurstville,1011,townhouse,immediate,0,0,Can you send me the inspection time?
+124,2026-04-02,William,Facebook,buyer,Chatswood,889943,townhouse,just_browsing,1,1,I am just browsing and comparing suburbs.
+125,2026-03-22,Isla,Facebook,buyer,Newtown,849409,house,within_3_months,0,1,I am looking for a family home near public transport.
+126,2026-04-13,James,Domain,buyer,Chatswood,829022,unit,within_1_month,1,0,I am looking for a family home near public transport.
+127,2026-04-05,Noah,Instagram,tenant,Ryde,1025,house,within_1_month,0,0,Is this rental still available?
+128,2026-03-19,William,Agency Website,buyer,Strathfield,867266,townhouse,within_1_month,1,0,I am just browsing and comparing suburbs.
+129,2026-04-24,Jack,Agency Website,tenant,Ryde,826,unit,within_3_months,0,0,I need to move in as soon as possible.
+130,2026-04-08,Ava,Domain,tenant,Sydney,729,townhouse,within_3_months,0,0,I need to move in as soon as possible.
+131,2026-04-25,Mia,Instagram,buyer,Newtown,795931,unit,within_1_month,0,0,I am pre-approved and looking to buy as soon as possible.
+132,2026-03-25,Liam,Facebook,tenant,Strathfield,611,house,just_browsing,0,0,I need to move in as soon as possible.
+133,2026-03-10,Leo,Instagram,buyer,Parramatta,821088,house,just_browsing,0,0,Can you send me the contract and inspection time?
+134,2026-03-18,Charlotte,Instagram,buyer,Chatswood,1373879,house,within_3_months,1,1,Can I inspect this property this weekend?
+135,2026-03-03,Lucas,Facebook,buyer,Hurstville,764886,unit,just_browsing,1,1,I am just browsing and comparing suburbs.
+136,2026-03-19,Sophie,Domain,buyer,Parramatta,1693092,townhouse,within_2_weeks,0,1,I am looking for a family home near public transport.
+137,2026-04-04,Lucas,Instagram,tenant,Ryde,1303,townhouse,within_2_weeks,1,0,Can you send me the inspection time?
+138,2026-03-28,Olivia,Facebook,tenant,Chatswood,1332,house,within_3_months,0,0,I am looking for a two-bedroom unit near the station.
+139,2026-03-26,Olivia,Agency Website,buyer,Sydney,1614893,townhouse,within_3_months,1,0,Is this property still available?
+140,2026-03-16,Liam,Instagram,tenant,Newtown,986,unit,within_3_months,0,0,I am looking for a two-bedroom unit near the station.
+141,2026-04-19,Leo,Domain,buyer,Ryde,889131,townhouse,within_1_month,0,1,I am just browsing and comparing suburbs.
+142,2026-03-07,Mia,Agency Website,buyer,Bondi,1013853,townhouse,within_1_month,0,0,I am interested in this property and want to know the price guide.
+143,2026-03-30,Ruby,Instagram,tenant,Zetland,1147,townhouse,within_2_weeks,1,0,Can you send me the inspection time?
+144,2026-03-31,Isla,Referral,buyer,Burwood,1226032,townhouse,within_2_weeks,1,0,I am pre-approved and looking to buy as soon as possible.
+145,2026-03-30,Isla,Domain,buyer,Parramatta,1423298,house,just_browsing,0,1,Can I inspect this property this weekend?
+146,2026-03-30,Ruby,Instagram,tenant,Parramatta,910,townhouse,just_browsing,1,0,Is this property pet friendly?
+147,2026-03-04,Isla,Domain,buyer,Strathfield,826851,townhouse,just_browsing,1,0,I am interested in this property and want to know the price guide.
+148,2026-03-29,Chloe,Instagram,tenant,Hurstville,612,house,within_2_weeks,1,0,Can you send me the inspection time?
+149,2026-04-13,William,Domain,buyer,Strathfield,788227,house,within_3_months,1,1,Can I inspect this property this weekend?
+150,2026-03-22,Amelia,Instagram,buyer,Sydney,1383627,house,within_1_month,1,0,I am looking for a family home near public transport.
+151,2026-03-20,Oliver,Facebook,tenant,Strathfield,1282,unit,just_browsing,0,0,Is this rental still available?
+152,2026-03-24,Henry,REA,buyer,Bondi,1366664,house,just_browsing,1,0,I am just browsing and comparing suburbs.
+153,2026-03-05,Henry,Domain,tenant,Ryde,1239,townhouse,within_2_weeks,0,0,Can I inspect this apartment this Saturday?
+154,2026-03-10,Leo,REA,buyer,Hurstville,997160,townhouse,just_browsing,0,1,Can you send me the contract and inspection time?
+155,2026-04-13,Lucas,Facebook,tenant,Hurstville,741,townhouse,within_3_months,1,0,I am just checking what rentals are available.
+156,2026-03-20,James,REA,tenant,Strathfield,1144,townhouse,just_browsing,0,0,I am just checking what rentals are available.
+157,2026-03-11,Charlotte,Instagram,buyer,Sydney,1174294,unit,within_1_month,1,1,Can you send me the contract and inspection time?
+158,2026-03-19,Amelia,REA,buyer,Burwood,1592290,townhouse,just_browsing,0,0,I am interested in this property and want to know the price guide.
+159,2026-04-26,Ethan,Domain,buyer,Newtown,761687,house,immediate,0,1,Is this property still available?
+160,2026-03-24,Lucas,Domain,tenant,Strathfield,551,townhouse,within_3_months,0,0,Can you send me the inspection time?
+161,2026-03-19,James,Referral,tenant,Sydney,1227,townhouse,within_2_weeks,0,0,I am just checking what rentals are available.
+162,2026-03-02,Ava,REA,buyer,Sydney,1756817,house,just_browsing,0,0,Can I inspect this property this weekend?
+163,2026-03-04,Lucas,Facebook,buyer,Hurstville,1608636,unit,within_2_weeks,1,0,Can I inspect this property this weekend?
+164,2026-04-15,Mia,Agency Website,buyer,Newtown,653280,townhouse,just_browsing,0,0,Is this property still available?
+165,2026-03-12,Amelia,Instagram,tenant,Strathfield,519,townhouse,just_browsing,1,0,Can I inspect this apartment this Saturday?
+166,2026-03-24,Ava,Referral,buyer,Parramatta,1398880,unit,within_3_months,0,1,Is this property still available?
+167,2026-03-09,Noah,Agency Website,tenant,Ryde,796,townhouse,immediate,1,0,I would like to apply for this property.
+168,2026-03-05,Isla,Domain,buyer,Burwood,1072766,unit,within_3_months,0,0,I am just browsing and comparing suburbs.
+169,2026-04-02,Grace,Instagram,tenant,Zetland,709,unit,within_1_month,1,0,Is this property pet friendly?
+170,2026-03-18,Jack,Agency Website,buyer,Newtown,1488906,townhouse,within_1_month,0,1,Can you send me the contract and inspection time?
+171,2026-04-14,James,Agency Website,buyer,Ryde,1209353,unit,within_1_month,0,1,I am looking for a family home near public transport.
+172,2026-04-04,Henry,Agency Website,tenant,Chatswood,531,house,within_3_months,0,0,I need to move in as soon as possible.
+173,2026-04-14,Isla,Agency Website,buyer,Zetland,738825,townhouse,within_3_months,1,0,Is this property still available?
+174,2026-04-12,Grace,Agency Website,buyer,Ryde,985516,unit,within_1_month,0,0,I am interested in this property and want to know the price guide.
+175,2026-03-16,Ethan,Agency Website,buyer,Newtown,717916,townhouse,immediate,0,0,I am interested in this property and want to know the price guide.
+176,2026-04-18,Amelia,Instagram,buyer,Sydney,1760357,house,within_1_month,1,1,I am looking for a family home near public transport.
+177,2026-03-02,Leo,Facebook,buyer,Ryde,1461571,townhouse,within_1_month,0,0,Can I inspect this property this weekend?
+178,2026-04-09,Henry,Referral,buyer,Zetland,1069804,unit,within_1_month,1,0,I am interested in this property and want to know the price guide.
+179,2026-04-27,Isla,Domain,tenant,Strathfield,1133,house,within_3_months,0,0,Is this rental still available?
+180,2026-04-20,Ethan,Instagram,buyer,Bondi,904515,unit,within_1_month,0,0,I am interested in this property and want to know the price guide.
+181,2026-03-24,Oliver,Instagram,tenant,Strathfield,928,townhouse,within_3_months,0,0,I would like to apply for this property.
+182,2026-03-26,James,Instagram,tenant,Newtown,1237,house,immediate,1,0,Is this rental still available?
+183,2026-03-29,Isla,Referral,tenant,Ryde,802,unit,within_1_month,0,0,I would like to apply for this property.
+184,2026-04-23,Jack,Instagram,tenant,Sydney,761,unit,within_3_months,0,0,I would like to apply for this property.
+185,2026-04-24,Amelia,Agency Website,buyer,Bondi,1225565,unit,within_2_weeks,1,1,I would like to make an offer if the inspection goes well.
+186,2026-04-07,Ruby,REA,tenant,Sydney,1124,townhouse,just_browsing,0,0,Can you send me the inspection time?
+187,2026-03-03,Ruby,Agency Website,tenant,Bondi,1235,townhouse,immediate,0,0,I am looking for a two-bedroom unit near the station.
+188,2026-04-11,Henry,Facebook,tenant,Bondi,1274,townhouse,within_3_months,1,0,I am looking for a two-bedroom unit near the station.
+189,2026-03-11,Isla,Facebook,buyer,Zetland,1624005,unit,within_3_months,0,0,Is this property still available?
+190,2026-04-16,Ethan,Facebook,tenant,Sydney,1228,house,within_1_month,1,0,Is this rental still available?
+191,2026-03-18,Isla,REA,buyer,Sydney,853028,unit,within_2_weeks,1,0,I would like to make an offer if the inspection goes well.
+192,2026-04-25,Leo,Agency Website,buyer,Hurstville,1305810,unit,just_browsing,1,0,I am interested in this property and want to know the price guide.
+193,2026-04-26,Henry,Facebook,buyer,Parramatta,838846,house,just_browsing,1,1,Can you send me the contract and inspection time?
+194,2026-03-04,Noah,Agency Website,tenant,Zetland,1061,townhouse,within_2_weeks,1,0,I am just checking what rentals are available.
+195,2026-03-28,Mia,Agency Website,buyer,Strathfield,1495685,house,just_browsing,0,0,I am pre-approved and looking to buy as soon as possible.
+196,2026-04-05,Henry,Domain,buyer,Newtown,1707500,house,immediate,0,1,I would like to make an offer if the inspection goes well.
+197,2026-03-26,Ethan,Agency Website,tenant,Ryde,824,unit,within_2_weeks,0,0,Is this property pet friendly?
+198,2026-03-03,Mia,Referral,buyer,Strathfield,1643513,townhouse,just_browsing,0,0,Can you send me the contract and inspection time?
+199,2026-03-21,William,Agency Website,tenant,Sydney,852,townhouse,just_browsing,0,0,I need to move in as soon as possible.
+200,2026-03-31,Olivia,Agency Website,buyer,Strathfield,879857,house,just_browsing,1,1,I would like to make an offer if the inspection goes well.
+201,2026-03-17,Ruby,Instagram,tenant,Bondi,1188,unit,just_browsing,1,0,I am just checking what rentals are available.
+202,2026-03-10,Lucas,Domain,tenant,Hurstville,1167,unit,just_browsing,1,0,Is this property pet friendly?
+203,2026-03-27,Mia,Facebook,tenant,Bondi,870,townhouse,within_3_months,1,0,I am just checking what rentals are available.
+204,2026-04-05,Sophie,Referral,tenant,Zetland,988,house,within_2_weeks,0,0,Can you send me the inspection time?
+205,2026-04-04,Ethan,Referral,tenant,Burwood,1074,house,within_3_months,1,0,Is this property pet friendly?
+206,2026-03-15,Henry,Agency Website,tenant,Bondi,1156,townhouse,within_1_month,1,0,I am just checking what rentals are available.
+207,2026-03-19,Jack,Instagram,buyer,Ryde,1446276,house,within_3_months,1,1,Is this property still available?
+208,2026-03-19,Amelia,Agency Website,tenant,Zetland,1121,house,within_1_month,0,0,I am just checking what rentals are available.
+209,2026-04-29,Oliver,Referral,tenant,Burwood,590,unit,within_2_weeks,1,0,Is this property pet friendly?
+210,2026-04-10,Lucas,Domain,tenant,Chatswood,873,house,immediate,0,0,I am just checking what rentals are available.
+211,2026-04-05,Leo,Facebook,tenant,Zetland,938,townhouse,within_2_weeks,0,0,Is this property pet friendly?
+212,2026-04-28,Amelia,Referral,buyer,Hurstville,1137001,townhouse,within_1_month,1,0,I am pre-approved and looking to buy as soon as possible.
+213,2026-04-29,Noah,Facebook,tenant,Zetland,640,townhouse,within_3_months,0,0,I need to move in as soon as possible.
+214,2026-04-06,William,Domain,tenant,Strathfield,741,house,immediate,1,0,I am just checking what rentals are available.
+215,2026-03-18,Charlotte,Domain,tenant,Strathfield,616,townhouse,just_browsing,1,0,I am just checking what rentals are available.
+216,2026-04-20,Henry,Instagram,buyer,Bondi,1018039,townhouse,within_2_weeks,0,1,I am looking for a family home near public transport.
+217,2026-03-26,Jack,REA,buyer,Sydney,1651293,house,just_browsing,1,0,I am just browsing and comparing suburbs.
+218,2026-03-16,Isla,Agency Website,tenant,Strathfield,759,townhouse,within_1_month,1,0,Can I inspect this apartment this Saturday?
+219,2026-04-12,Jack,Facebook,buyer,Burwood,984950,house,within_1_month,0,0,I would like to make an offer if the inspection goes well.
+220,2026-04-09,Lucas,REA,tenant,Sydney,939,unit,within_1_month,1,0,I am just checking what rentals are available.
+221,2026-04-18,Lucas,Referral,buyer,Hurstville,821694,townhouse,within_3_months,1,0,Can you send me the contract and inspection time?
+222,2026-04-23,Oliver,Instagram,buyer,Bondi,1775457,unit,immediate,0,0,I am interested in this property and want to know the price guide.
+223,2026-04-13,Charlotte,Referral,buyer,Hurstville,1675146,unit,just_browsing,1,0,Can you send me the contract and inspection time?
+224,2026-04-02,Liam,Facebook,tenant,Hurstville,509,townhouse,within_3_months,0,0,I am just checking what rentals are available.
+225,2026-04-22,Olivia,Referral,buyer,Bondi,803154,unit,immediate,1,1,I am looking for a family home near public transport.
+226,2026-04-29,James,Domain,buyer,Burwood,1507456,unit,immediate,0,0,I am interested in this property and want to know the price guide.
+227,2026-04-25,Grace,Facebook,buyer,Chatswood,1780994,unit,within_1_month,1,1,Is this property still available?
+228,2026-04-03,Mia,Referral,tenant,Bondi,1304,unit,within_2_weeks,1,0,Can I inspect this apartment this Saturday?
+229,2026-04-22,Lucas,REA,buyer,Zetland,1375949,unit,within_3_months,1,1,I would like to make an offer if the inspection goes well.
+230,2026-04-21,Liam,Instagram,tenant,Parramatta,696,unit,immediate,0,0,Is this rental still available?
+231,2026-03-29,William,Referral,tenant,Parramatta,700,townhouse,just_browsing,0,0,Can I inspect this apartment this Saturday?
+232,2026-04-18,Noah,REA,buyer,Ryde,1256629,unit,within_3_months,0,0,Is this property still available?
+233,2026-04-12,Chloe,REA,buyer,Newtown,1280196,house,within_2_weeks,1,0,I am pre-approved and looking to buy as soon as possible.
+234,2026-03-04,Ethan,Referral,tenant,Newtown,1254,townhouse,within_3_months,1,0,Can you send me the inspection time?
+235,2026-03-25,Leo,Instagram,buyer,Zetland,1155346,unit,within_3_months,0,1,I would like to make an offer if the inspection goes well.
+236,2026-04-05,Liam,Facebook,tenant,Ryde,992,unit,within_3_months,0,0,I am looking for a two-bedroom unit near the station.
+237,2026-03-22,Amelia,Facebook,tenant,Strathfield,544,townhouse,within_1_month,0,0,Is this property pet friendly?
+238,2026-04-13,William,Instagram,tenant,Parramatta,1344,unit,within_1_month,1,0,Is this property pet friendly?
+239,2026-04-25,Sophie,Agency Website,tenant,Parramatta,666,unit,within_3_months,0,0,Is this rental still available?
+240,2026-04-28,Lucas,Instagram,buyer,Strathfield,1243618,house,within_2_weeks,0,1,Can you send me the contract and inspection time?
+241,2026-04-02,James,Facebook,buyer,Chatswood,1634592,house,within_1_month,1,1,I am just browsing and comparing suburbs.
+242,2026-04-06,Lucas,Referral,buyer,Sydney,684015,house,within_1_month,1,0,I am looking for a family home near public transport.
+243,2026-03-15,Grace,Instagram,buyer,Bondi,1697111,townhouse,within_2_weeks,0,1,Is this property still available?
+244,2026-03-11,Ethan,REA,buyer,Sydney,1796190,house,within_3_months,1,1,I am interested in this property and want to know the price guide.
+245,2026-04-23,Amelia,Referral,tenant,Parramatta,1232,unit,just_browsing,0,0,I am looking for a two-bedroom unit near the station.
+246,2026-04-15,Mia,Domain,tenant,Bondi,967,house,within_2_weeks,0,0,Can you send me the inspection time?
+247,2026-04-12,James,Domain,tenant,Parramatta,994,townhouse,just_browsing,1,0,I am looking for a two-bedroom unit near the station.
+248,2026-04-04,Henry,Domain,tenant,Ryde,1282,townhouse,immediate,1,0,I am looking for a two-bedroom unit near the station.
+249,2026-04-03,Mia,REA,tenant,Bondi,1084,townhouse,immediate,0,0,I need to move in as soon as possible.
+250,2026-03-24,Grace,Facebook,buyer,Hurstville,1160043,townhouse,within_1_month,1,0,I am just browsing and comparing suburbs.
+251,2026-03-26,Grace,Facebook,buyer,Ryde,1648255,unit,immediate,0,0,I am pre-approved and looking to buy as soon as possible.
+252,2026-04-24,Liam,Referral,tenant,Strathfield,1029,unit,immediate,1,0,Can I inspect this apartment this Saturday?
+253,2026-03-18,Noah,Domain,tenant,Burwood,1370,townhouse,within_2_weeks,1,0,Can I inspect this apartment this Saturday?
+254,2026-03-14,Ruby,REA,tenant,Newtown,528,house,within_1_month,0,0,I would like to apply for this property.
+255,2026-04-13,Oliver,Agency Website,tenant,Newtown,1223,townhouse,just_browsing,1,0,I would like to apply for this property.
+256,2026-03-04,Jack,Facebook,tenant,Bondi,1308,unit,just_browsing,1,0,Can you send me the inspection time?
+257,2026-04-20,Isla,Facebook,buyer,Bondi,1396190,townhouse,within_1_month,0,1,I am looking for a family home near public transport.
+258,2026-04-19,William,Agency Website,buyer,Bondi,804154,unit,within_2_weeks,1,0,I would like to make an offer if the inspection goes well.
+259,2026-04-17,Grace,Agency Website,tenant,Strathfield,559,unit,within_3_months,0,0,Can I inspect this apartment this Saturday?
+260,2026-03-07,Mia,Domain,buyer,Sydney,1553829,house,within_3_months,1,1,I am looking for a family home near public transport.
+261,2026-03-23,Oliver,Domain,tenant,Hurstville,1062,house,immediate,0,0,I am looking for a two-bedroom unit near the station.
+262,2026-03-25,Amelia,Referral,tenant,Ryde,1376,unit,within_1_month,1,0,I would like to apply for this property.
+263,2026-03-20,Ava,Facebook,buyer,Sydney,782680,unit,within_2_weeks,0,1,I am looking for a family home near public transport.
+264,2026-04-20,Amelia,Agency Website,buyer,Burwood,1167136,townhouse,within_3_months,1,1,Can you send me the contract and inspection time?
+265,2026-03-09,Henry,Domain,tenant,Newtown,790,townhouse,within_3_months,0,0,I am looking for a two-bedroom unit near the station.
+266,2026-04-22,William,REA,buyer,Burwood,1322483,townhouse,within_3_months,1,1,I am just browsing and comparing suburbs.
+267,2026-03-21,Henry,Referral,buyer,Zetland,1158400,house,within_1_month,0,1,I am looking for a family home near public transport.
+268,2026-04-29,Ruby,REA,buyer,Hurstville,1794267,unit,within_3_months,1,0,I am pre-approved and looking to buy as soon as possible.
+269,2026-04-23,Amelia,Facebook,buyer,Zetland,941879,townhouse,within_2_weeks,1,1,I would like to make an offer if the inspection goes well.
+270,2026-04-15,Liam,Facebook,tenant,Chatswood,909,townhouse,within_1_month,0,0,I am just checking what rentals are available.
+271,2026-04-20,Ethan,Referral,buyer,Ryde,828220,unit,just_browsing,1,0,I am just browsing and comparing suburbs.
+272,2026-04-18,Sophie,Facebook,buyer,Chatswood,672120,unit,within_2_weeks,0,1,I would like to make an offer if the inspection goes well.
+273,2026-03-29,Ethan,Facebook,tenant,Zetland,1240,townhouse,just_browsing,0,0,I would like to apply for this property.
+274,2026-03-19,Liam,Domain,buyer,Chatswood,947114,house,immediate,1,0,I would like to make an offer if the inspection goes well.
+275,2026-03-23,James,Domain,buyer,Zetland,1598850,house,within_3_months,0,1,Can I inspect this property this weekend?
+276,2026-04-24,Sophie,Referral,buyer,Chatswood,994675,townhouse,immediate,0,0,I am just browsing and comparing suburbs.
+277,2026-03-22,Oliver,Facebook,tenant,Zetland,687,house,just_browsing,0,0,I would like to apply for this property.
+278,2026-03-02,William,REA,tenant,Zetland,1056,house,within_3_months,1,0,I am looking for a two-bedroom unit near the station.
+279,2026-03-18,Amelia,Instagram,tenant,Chatswood,1268,townhouse,within_2_weeks,0,0,I would like to apply for this property.
+280,2026-03-08,Ava,Referral,buyer,Zetland,1756698,townhouse,within_1_month,0,1,Is this property still available?
+281,2026-03-23,Ethan,Facebook,buyer,Hurstville,1011816,townhouse,just_browsing,1,0,I would like to make an offer if the inspection goes well.
+282,2026-03-08,Lucas,Agency Website,tenant,Chatswood,637,house,within_2_weeks,1,0,I would like to apply for this property.
+283,2026-03-28,Leo,Facebook,buyer,Ryde,1013299,townhouse,within_3_months,0,1,I am interested in this property and want to know the price guide.
+284,2026-03-21,Isla,Instagram,buyer,Parramatta,1402959,unit,within_1_month,0,0,Can you send me the contract and inspection time?
+285,2026-04-05,Chloe,Referral,tenant,Zetland,868,townhouse,within_2_weeks,1,0,I am just checking what rentals are available.
+286,2026-03-06,Ruby,Domain,buyer,Bondi,1262556,unit,within_3_months,1,0,I would like to make an offer if the inspection goes well.
+287,2026-03-11,Isla,Instagram,tenant,Zetland,1012,townhouse,just_browsing,1,0,Is this rental still available?
+288,2026-04-04,Noah,Referral,tenant,Zetland,1009,unit,within_1_month,1,0,I am looking for a two-bedroom unit near the station.
+289,2026-04-25,Noah,Facebook,tenant,Burwood,806,unit,within_2_weeks,1,0,I am just checking what rentals are available.
+290,2026-04-21,Ruby,Referral,tenant,Strathfield,1331,townhouse,within_2_weeks,0,0,I am looking for a two-bedroom unit near the station.
+291,2026-04-20,Charlotte,REA,tenant,Parramatta,1033,house,just_browsing,0,0,I need to move in as soon as possible.
+292,2026-03-19,Ruby,Agency Website,tenant,Ryde,1371,townhouse,within_1_month,1,0,Is this rental still available?
+293,2026-03-18,Mia,Referral,tenant,Sydney,705,unit,within_3_months,0,0,Can you send me the inspection time?
+294,2026-03-10,Ruby,Referral,tenant,Burwood,1092,house,within_3_months,1,0,I am looking for a two-bedroom unit near the station.
+295,2026-04-02,Ava,Referral,buyer,Strathfield,1603565,house,immediate,0,1,Is this property still available?
+296,2026-04-10,Ethan,Domain,tenant,Ryde,857,unit,immediate,1,0,I am looking for a two-bedroom unit near the station.
+297,2026-03-21,Henry,Agency Website,tenant,Ryde,1041,unit,within_3_months,1,0,I am just checking what rentals are available.
+298,2026-04-10,Isla,Domain,buyer,Chatswood,981315,house,immediate,0,0,Can you send me the contract and inspection time?
+299,2026-04-14,Mia,Referral,tenant,Burwood,612,house,within_3_months,0,0,Is this rental still available?
+300,2026-04-12,Leo,Domain,buyer,Newtown,1290699,townhouse,within_1_month,0,1,I am just browsing and comparing suburbs.
